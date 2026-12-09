@@ -1,0 +1,27 @@
+# ninja log v7
+11	1194	8169652987729808	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	c6d2cdaae4ae9b9f
+8	644	8168172284905576	CMakeFiles/tests.dir/tests/test_main.cpp.obj	4eb192581a4b1875
+66	1572	8168801496141804	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	a1eda7e37d5b5576
+62	1822	8168801496101660	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock-all.cc.obj	50141fcee19019b5
+53	1800	8168801496021381	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	57c39fe4c7249ef1
+49	2345	8168801495981246	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/__/googletest/src/gtest-all.cc.obj	d9fc064ca080c386
+57	2259	8168801496061521	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/__/googletest/src/gtest-all.cc.obj	8b716cf93aa23cda
+2346	2393	8168801518954455	lib/gmock.lib	4388d8907ba8a150
+2261	2352	8168801518091458	lib/gmock_main.lib	278c7d88d01d0d6c
+7	1832	8169652987679642	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	cf8ca264ab3edcc4
+1833	1889	8169653005951127	lib/gtest.lib	3cad7fe86da9bf12
+1889	1916	8169653006506590	lib/gtest_main.lib	4cf9e04c2f64ae5c
+1916	2279	8169653010363655	tests.exe	bbcdd14378b9d3b1
+1916	2279	8169653010363655	tests[1]_tests.cmake	bbcdd14378b9d3b1
+1916	2279	8169653010363655	C:/lab2/out/build/x64-Debug/tests[1]_tests.cmake	bbcdd14378b9d3b1
+31	1210	8169652987930486	CMakeFiles/tests.dir/tests/test_insert_remove.cpp.obj	1c98cbe4e54037ff
+11	661	8168189932717279	CMakeFiles/tests.dir/tests/test_iterators.cpp.obj	34a181dad82ee860
+16	1192	8169652987769945	CMakeFiles/tests.dir/tests/test_constructors.cpp.obj	9d88373d885d3049
+19	1198	8169652987810077	CMakeFiles/tests.dir/tests/test_destructors.cpp.obj	46af5b53aea5f12a
+6	652	8168181217699868	CMakeFiles/tests.dir/tests/test_copy_move.cpp.obj	cb9cb0daa53dba60
+5	18	8169652967746189	clean	4657a475079c8ec1
+24	1204	8169652987850211	CMakeFiles/tests.dir/tests/test_copy_swap.cpp.obj	9a4f64caa9c82be9
+28	1206	8169652987890348	CMakeFiles/tests.dir/tests/test_move.cpp.obj	ec4d725a7e4b8ef5
+43	879	8168821323229890	CMakeFiles/tests.dir/tests/test_iterator_factories.cpp.obj	22ced90c27ffaefb
+39	1196	8169652988010761	CMakeFiles/tests.dir/tests/test_const_iterator.cpp.obj	70a54490e9a1c2ab
+35	1208	8169652987970619	CMakeFiles/tests.dir/tests/test_iterator.cpp.obj	8450f4ed2dde5720

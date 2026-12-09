@@ -1,0 +1,267 @@
+{
+  "tests": 51,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "ArrayTest",
+      "tests": 51,
+      "testsuite": [
+        {
+          "name": "DefaultConstructor",
+          "file": "C:\\lab2\\tests\\test_constructors.cpp",
+          "line": 6
+        },
+        {
+          "name": "ConstructorWithCapacity",
+          "file": "C:\\lab2\\tests\\test_constructors.cpp",
+          "line": 13
+        },
+        {
+          "name": "ZeroCapacityConstructor",
+          "file": "C:\\lab2\\tests\\test_constructors.cpp",
+          "line": 21
+        },
+        {
+          "name": "ConstructorWithCustomType",
+          "file": "C:\\lab2\\tests\\test_constructors.cpp",
+          "line": 28
+        },
+        {
+          "name": "DestructorEmptyArray",
+          "file": "C:\\lab2\\tests\\test_destructors.cpp",
+          "line": 7
+        },
+        {
+          "name": "DestructorCallsElementDestructors",
+          "file": "C:\\lab2\\tests\\test_destructors.cpp",
+          "line": 17
+        },
+        {
+          "name": "DestructorAfterRemove",
+          "file": "C:\\lab2\\tests\\test_destructors.cpp",
+          "line": 32
+        },
+        {
+          "name": "DestructorStressNoDoubleFree",
+          "file": "C:\\lab2\\tests\\test_destructors.cpp",
+          "line": 50
+        },
+        {
+          "name": "DestructorWithStrings",
+          "file": "C:\\lab2\\tests\\test_destructors.cpp",
+          "line": 59
+        },
+        {
+          "name": "CopyConstructorEmpty",
+          "file": "C:\\lab2\\tests\\test_copy_swap.cpp",
+          "line": 8
+        },
+        {
+          "name": "CopyConstructorWithElements",
+          "file": "C:\\lab2\\tests\\test_copy_swap.cpp",
+          "line": 21
+        },
+        {
+          "name": "CopyConstructorDeepCopy",
+          "file": "C:\\lab2\\tests\\test_copy_swap.cpp",
+          "line": 45
+        },
+        {
+          "name": "CopyAssignmentEmptyToNonEmpty",
+          "file": "C:\\lab2\\tests\\test_copy_swap.cpp",
+          "line": 62
+        },
+        {
+          "name": "CopyAssignmentNonEmpty",
+          "file": "C:\\lab2\\tests\\test_copy_swap.cpp",
+          "line": 83
+        },
+        {
+          "name": "CopyAssignmentSelf",
+          "file": "C:\\lab2\\tests\\test_copy_swap.cpp",
+          "line": 106
+        },
+        {
+          "name": "CopyAssignmentDeepCopy",
+          "file": "C:\\lab2\\tests\\test_copy_swap.cpp",
+          "line": 120
+        },
+        {
+          "name": "MoveConstructorEmpty",
+          "file": "C:\\lab2\\tests\\test_move.cpp",
+          "line": 5
+        },
+        {
+          "name": "MoveConstructorWithElements",
+          "file": "C:\\lab2\\tests\\test_move.cpp",
+          "line": 19
+        },
+        {
+          "name": "MoveConstructorDeepCopyStrings",
+          "file": "C:\\lab2\\tests\\test_move.cpp",
+          "line": 42
+        },
+        {
+          "name": "MoveAssignmentToEmpty",
+          "file": "C:\\lab2\\tests\\test_move.cpp",
+          "line": 57
+        },
+        {
+          "name": "MoveAssignmentToPopulated",
+          "file": "C:\\lab2\\tests\\test_move.cpp",
+          "line": 78
+        },
+        {
+          "name": "MoveAssignmentSelf",
+          "file": "C:\\lab2\\tests\\test_move.cpp",
+          "line": 104
+        },
+        {
+          "name": "MoveAssignmentStrings",
+          "file": "C:\\lab2\\tests\\test_move.cpp",
+          "line": 119
+        },
+        {
+          "name": "InsertToEmpty",
+          "file": "C:\\lab2\\tests\\test_insert_remove.cpp",
+          "line": 5
+        },
+        {
+          "name": "InsertTriggersGrowAndUsesMove",
+          "file": "C:\\lab2\\tests\\test_insert_remove.cpp",
+          "line": 18
+        },
+        {
+          "name": "InsertStringsEnd",
+          "file": "C:\\lab2\\tests\\test_insert_remove.cpp",
+          "line": 36
+        },
+        {
+          "name": "InsertAtIndexStart",
+          "file": "C:\\lab2\\tests\\test_insert_remove.cpp",
+          "line": 48
+        },
+        {
+          "name": "InsertAtIndexMiddle",
+          "file": "C:\\lab2\\tests\\test_insert_remove.cpp",
+          "line": 71
+        },
+        {
+          "name": "InsertStringsMiddle",
+          "file": "C:\\lab2\\tests\\test_insert_remove.cpp",
+          "line": 91
+        },
+        {
+          "name": "RemoveFromMiddle",
+          "file": "C:\\lab2\\tests\\test_insert_remove.cpp",
+          "line": 107
+        },
+        {
+          "name": "RemoveFromStart",
+          "file": "C:\\lab2\\tests\\test_insert_remove.cpp",
+          "line": 128
+        },
+        {
+          "name": "RemoveFromEnd",
+          "file": "C:\\lab2\\tests\\test_insert_remove.cpp",
+          "line": 144
+        },
+        {
+          "name": "RemoveOnlyElement",
+          "file": "C:\\lab2\\tests\\test_insert_remove.cpp",
+          "line": 162
+        },
+        {
+          "name": "RemoveStrings",
+          "file": "C:\\lab2\\tests\\test_insert_remove.cpp",
+          "line": 177
+        },
+        {
+          "name": "IteratorEmptyArray",
+          "file": "C:\\lab2\\tests\\test_iterator.cpp",
+          "line": 5
+        },
+        {
+          "name": "IteratorSingleElement",
+          "file": "C:\\lab2\\tests\\test_iterator.cpp",
+          "line": 13
+        },
+        {
+          "name": "IteratorForwardTraversal",
+          "file": "C:\\lab2\\tests\\test_iterator.cpp",
+          "line": 24
+        },
+        {
+          "name": "IteratorSetMethod",
+          "file": "C:\\lab2\\tests\\test_iterator.cpp",
+          "line": 40
+        },
+        {
+          "name": "IteratorOperators",
+          "file": "C:\\lab2\\tests\\test_iterator.cpp",
+          "line": 56
+        },
+        {
+          "name": "ReverseIteratorTraversal",
+          "file": "C:\\lab2\\tests\\test_iterator.cpp",
+          "line": 79
+        },
+        {
+          "name": "ReverseIteratorOperators",
+          "file": "C:\\lab2\\tests\\test_iterator.cpp",
+          "line": 99
+        },
+        {
+          "name": "ConstIteratorReadOnly",
+          "file": "C:\\lab2\\tests\\test_iterator.cpp",
+          "line": 113
+        },
+        {
+          "name": "ConstReverseIterator",
+          "file": "C:\\lab2\\tests\\test_iterator.cpp",
+          "line": 130
+        },
+        {
+          "name": "IteratorComparison",
+          "file": "C:\\lab2\\tests\\test_iterator.cpp",
+          "line": 149
+        },
+        {
+          "name": "IteratorBeginEnd",
+          "file": "C:\\lab2\\tests\\test_iterator.cpp",
+          "line": 168
+        },
+        {
+          "name": "ConstIteratorEmptyArray",
+          "file": "C:\\lab2\\tests\\test_const_iterator.cpp",
+          "line": 5
+        },
+        {
+          "name": "ConstIteratorSingleElement",
+          "file": "C:\\lab2\\tests\\test_const_iterator.cpp",
+          "line": 13
+        },
+        {
+          "name": "ConstIteratorForwardTraversal",
+          "file": "C:\\lab2\\tests\\test_const_iterator.cpp",
+          "line": 27
+        },
+        {
+          "name": "ConstReverseIteratorTraversal",
+          "file": "C:\\lab2\\tests\\test_const_iterator.cpp",
+          "line": 44
+        },
+        {
+          "name": "ConstIteratorComparison",
+          "file": "C:\\lab2\\tests\\test_const_iterator.cpp",
+          "line": 61
+        },
+        {
+          "name": "ConstIteratorCbeginCend",
+          "file": "C:\\lab2\\tests\\test_const_iterator.cpp",
+          "line": 81
+        }
+      ]
+    }
+  ]
+}
